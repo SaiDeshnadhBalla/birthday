@@ -1,6 +1,7 @@
 {
   "name": "hppy-bday",
   "private": true,
+  "homepage": "https://saideshnadhballa.github.io/hppy_bday/",
   "version": "0.0.0",
   "type": "module",
   "scripts": {
